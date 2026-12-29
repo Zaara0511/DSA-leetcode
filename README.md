@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Zaara0511/DSA-leetcode/tree/master/0319-bulb-switcher) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Zaara0511/DSA-leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 ## Brainteaser
 |  |
 | ------- |
@@ -17,4 +18,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Zaara0511/DSA-leetcode/tree/master/0338-counting-bits) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Zaara0511/DSA-leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+## Array
+|  |
+| ------- |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Zaara0511/DSA-leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+## Hash Table
+|  |
+| ------- |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Zaara0511/DSA-leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+## Prefix Sum
+|  |
+| ------- |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Zaara0511/DSA-leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 <!---LeetCode Topics End-->
